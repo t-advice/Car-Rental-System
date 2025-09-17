@@ -9,6 +9,6 @@ namespace CarRentalSystem.Models
 {
     public class SedanCar : Car
     {
-        public SedanCar(string model) : base(model, 500, CarType.Sedan) { }
+        public SedanCar(string model) : base(model, 650, CarType.Sedan) { }
     }
 }

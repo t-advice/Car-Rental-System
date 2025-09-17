@@ -9,6 +9,6 @@ namespace CarRentalSystem.Models
 {
     public class SuvCar : Car
     {
-        public SuvCar(string model) : base(model, 800, CarType.Suv) { }    // Constructor to initialize SUV car with model, price, and type
+        public SuvCar(string model) : base(model, 850, CarType.Suv) { }    // Constructor to initialize SUV car with model, price, and type
     }
 }

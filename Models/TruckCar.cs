@@ -9,7 +9,7 @@ namespace CarRentalSystem.Models
 {
     public class TruckCar : Car
     {
-        public TruckCar(string model) : base(model, 1000, CarType.Truck) { } 
+        public TruckCar(string model) : base(model, 1050, CarType.Truck) { } 
         public override decimal CalculateRentalCost(int days)  // this method applies a surcharge to truck rentals. 
         {
             decimal baseCost = base.CalculateRentalCost(days);
